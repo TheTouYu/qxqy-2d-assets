@@ -1,0 +1,17 @@
+.agents/skills/
+tools/
+.scratch/*
+!.scratch/atlas/
+.scratch/atlas/*
+!.scratch/atlas/BOARD.md
+!.scratch/atlas/issues/
+.scratch/atlas/issues/*
+!.scratch/atlas/issues/*.md
+node_modules/
+dist/
+*.log
+
+/room.cjs
+/index.html
+/play-room.cmd
+/evidence/

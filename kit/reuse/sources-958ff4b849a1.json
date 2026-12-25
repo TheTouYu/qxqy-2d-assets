@@ -1,0 +1,128 @@
+[
+  {
+    "k": "core_music",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_music.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_music.lua",
+    "sha": "e90c680c9eb1372d6a42b6d73587a13ea811f19a1055a59e5843a02ba431cde8"
+  },
+  {
+    "k": "view_quick_music",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_quick_music.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_quick_music.lua",
+    "sha": "da9a8bd962952211f7053fea977c27dcc1bc0d042ce6e2b7b318ec603dd0743c"
+  },
+  {
+    "k": "audio",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\audio.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\audio.lua",
+    "sha": "d920cae17a861281d163c1e916645e8a0acfbf6b77eefaa1a09b39a0e038255c"
+  },
+  {
+    "k": "view_panorama_fx",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_panorama_fx.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_panorama_fx.lua",
+    "sha": "e7e70176c47a6a6f5abc1a770cf08b1de2ca4620c6086df2dd565d2c3f813ec2"
+  },
+  {
+    "k": "core_wallpaper",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_wallpaper.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_wallpaper.lua",
+    "sha": "1b26082b791a20d968a41d0852ba2b42afab090d307a538379c9f5f79f93f08e"
+  },
+  {
+    "k": "core_discovery",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_discovery.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_discovery.lua",
+    "sha": "e48acdb8fcd1b30af421a4559008f782083bcc483d0e466ca3f1919111e967cf"
+  },
+  {
+    "k": "core_affinity",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_affinity.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_affinity.lua",
+    "sha": "6763b671390bdabd98ac045e4ffe953fa5959ec8c8e6387f38adf5d08571889b"
+  },
+  {
+    "k": "core_room",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_room.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_room.lua",
+    "sha": "35b0b5cf2c0aff4e8b861f1a7ffb4831e5cfbdb56770b2a19ee2166817c36e7e"
+  },
+  {
+    "k": "core_arena_board",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_arena_board.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_arena_board.lua",
+    "sha": "af9633c7955aabfe778fe845e45fb0829b0abf986c0e740ec6b42d55127e2d26"
+  },
+  {
+    "k": "core_board",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_board.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_board.lua",
+    "sha": "6f5eea438ea1c61052544d08ca17f245cca643ca422b2752f9d6ac9a70c8b5da"
+  },
+  {
+    "k": "core_arena_wire",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_arena_wire.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_arena_wire.lua",
+    "sha": "01a8dc3cb5bb17f3e6170df2b678445fc22b9c55839ff6771a59590f29213567"
+  },
+  {
+    "k": "scr_arena",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\scr_arena.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\scr_arena.lua",
+    "sha": "29e18b792176d010d72619486c138ee727cf964fc21c9776983341c96eca5d16"
+  },
+  {
+    "k": "core_element_wire",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_element_wire.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_element_wire.lua",
+    "sha": "5c4db1710c994e70b0bd3c893bdb429df2ec507f53717c87e4f9d5d51e1e34ba"
+  },
+  {
+    "k": "core_element",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_element.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_element.lua",
+    "sha": "c057123852a4229b481edeb524b5d2d76b79ca29ea40006cef33759d63447d0f"
+  },
+  {
+    "k": "view_element",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_element.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_element.lua",
+    "sha": "5c9c1c3662dd88f04751b47c1e6868c98e0041010a47a2607d685bd3036d94c0"
+  },
+  {
+    "k": "view_element_fx",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_element_fx.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_element_fx.lua",
+    "sha": "7bbc1d89a0b2792aa0f73fd438526d3e44c7d9e3c6a656d08345b2afdd20fc2b"
+  },
+  {
+    "k": "core_opening",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\core_opening.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\core_opening.lua",
+    "sha": "ee202b2229db0f9572128ba287d06f7ae7d8753f3754c3bd86e3db1246e0cb29"
+  },
+  {
+    "k": "view_quick_guide",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_quick_guide.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_quick_guide.lua",
+    "sha": "3761ca9fe4292669419a62c7c2095baad31c06d80bae5ba58abd71071941be69"
+  },
+  {
+    "k": "view_charge_guide",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_charge_guide.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_charge_guide.lua",
+    "sha": "283215d6f5a5146aafab35a78e22362515c69eba79a035330d476cbfdc8f13a4"
+  },
+  {
+    "k": "view_kit",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_kit.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_kit.lua",
+    "sha": "b0d0d10e66f359fc5efd6e6893a37e35539060c30479cf600faf5d2dfe8aa34d"
+  },
+  {
+    "k": "view_layers",
+    "p": "E:\\h\\qxqy-2d-assets\\kit\\reuse\\view_layers.lua",
+    "src": "E:\\h\\genshin-ts\\workspace\\tetris\\lua\\tetris\\view_layers.lua",
+    "sha": "fee4556b08f4ca96026d8b954f721087e339e1d2d8920932d058041e47add92c"
+  }
+]

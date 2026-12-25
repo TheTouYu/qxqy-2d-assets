@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "project": "4a04ee9364262e08",
+  "core": "4201d00040b6db05",
+  "three": false,
+  "kit": [
+    "music",
+    "sfx",
+    "wall",
+    "save",
+    "collection",
+    "coop",
+    "signal",
+    "sync",
+    "icons",
+    "reaction",
+    "opening",
+    "discovery",
+    "charge"
+  ]
+}

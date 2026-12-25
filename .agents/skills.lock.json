@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "mainRepo": "E:\\h\\genshin-ts",
+  "mainHead": "f736467973169453d47055711066ece8a54d1157",
+  "profile": "studio",
+  "createdAt": "2026-12-25T15:33:30.993Z",
+  "skills": [
+    {
+      "name": "game-from-scratch",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\game-from-scratch"
+    },
+    {
+      "name": "genshin-ts-asset-operations",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\genshin-ts-asset-operations"
+    },
+    {
+      "name": "static-gil-model-builder",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\static-gil-model-builder"
+    },
+    {
+      "name": "dsl-nodegraph-development",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\dsl-nodegraph-development"
+    },
+    {
+      "name": "gil-node-graph-reading",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\gil-node-graph-reading"
+    },
+    {
+      "name": "gil-node-graph-editing",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\gil-node-graph-editing"
+    },
+    {
+      "name": "client-nodegraph-development",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\client-nodegraph-development"
+    },
+    {
+      "name": "composite-docs-navigator",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\composite-docs-navigator"
+    },
+    {
+      "name": "verify-injection",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\verify-injection"
+    },
+    {
+      "name": "debug-log-investigator",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\debug-log-investigator"
+    },
+    {
+      "name": "device-playtest-loop",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\device-playtest-loop"
+    },
+    {
+      "name": "lua-2d-ui-game-build",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\lua-2d-ui-game-build"
+    },
+    {
+      "name": "qxqy-ui-framework",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\qxqy-ui-framework"
+    },
+    {
+      "name": "simulator-2d-route",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\simulator-2d-route"
+    },
+    {
+      "name": "game-sfx-kit",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\game-sfx-kit"
+    },
+    {
+      "name": "game-workspace-bootstrap",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\game-workspace-bootstrap"
+    },
+    {
+      "name": "task-retrospective",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\task-retrospective"
+    },
+    {
+      "name": "dsh-session-history",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\dsh-session-history"
+    },
+    {
+      "name": "skill-creator",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\skill-creator"
+    },
+    {
+      "name": "genshin-ts-project-adapter",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\genshin-ts-project-adapter"
+    },
+    {
+      "name": "miliastra-knowledge",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\miliastra-knowledge"
+    },
+    {
+      "name": "image-css-builder",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\image-css-builder"
+    },
+    {
+      "name": "image-svg-builder",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\image-svg-builder"
+    },
+    {
+      "name": "gui-world-state",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\gui-world-state"
+    },
+    {
+      "name": "gui-annotation",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\gui-annotation"
+    },
+    {
+      "name": "gui-state-machine",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\gui-state-machine"
+    },
+    {
+      "name": "gui-text-collect",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\gui-text-collect"
+    },
+    {
+      "name": "editor-incremental-gia-investigator",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\editor-incremental-gia-investigator"
+    },
+    {
+      "name": "diff-capture-cli-builder",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\diff-capture-cli-builder"
+    },
+    {
+      "name": "document-governance",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\document-governance"
+    },
+    {
+      "name": "task-prompt-builder",
+      "target": "E:\\h\\genshin-ts\\.agents\\skills\\task-prompt-builder"
+    }
+  ]
+}
