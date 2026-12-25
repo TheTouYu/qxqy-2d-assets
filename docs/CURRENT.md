@@ -34,4 +34,6 @@
 
 ## 采集进度
 
-- 01 · 现场 1730 图、159 动效，原片可核 1416 图、159 动效。其余 314 个图片编号由现场补证。见 atlas/data/coverage.json，按 atlas/README.md 运行 video.py 和 inventory.py。
+- 01 · 现场 1730 图、159 动效，原片可核 1416 图、159 动效。其余 314 个图片编号由现场补证。见 kit/atlas/data/coverage.json，按 atlas/README.md 运行 video.py 和 inventory.py。
+
+- 02 · 1730 张真机双尺寸绑定与对照，1692 项通过，38 项保留风险。见 kit/atlas/data/native.json、run.json。复跑 atlas/native.py 和 images.py，条件见 atlas/README.md。

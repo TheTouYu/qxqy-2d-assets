@@ -7,4 +7,4 @@
 - [x] 分别报告视频可见项、现场可见项、去重后数量、已确认 ID 数、缺口与差异。有缺口先做已确认部分，保留可续采位置。
 - [x] 交付可复跑清单与核验方法。示例项需能从记录反查原帧和编辑器位置。
 
-现场 1730 图、159 动效，原片可核 1416 图、159 动效。其余 314 个图片编号由现场补证。见 atlas/data/coverage.json，按 atlas/README.md 运行 video.py 和 inventory.py。
+现场 1730 图、159 动效，原片可核 1416 图、159 动效。其余 314 个图片编号由现场补证。见 kit/atlas/data/coverage.json，按 atlas/README.md 运行 video.py 和 inventory.py。
