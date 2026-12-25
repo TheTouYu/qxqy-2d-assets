@@ -4,7 +4,7 @@ from pathlib import Path
 import json, subprocess
 import numpy as np, cv2 as cv
 
-DATA=Path('atlas/data')
+DATA=Path('kit/atlas/data')
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def dump(p,obj):
     p.parent.mkdir(exist_ok=True,parents=True)

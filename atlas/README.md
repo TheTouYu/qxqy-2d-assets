@@ -1,5 +1,9 @@
 # 千星原生 UI 资产索引
 
+直接打开 [本机可视化图集](../evidence/index.html)。点击卡片看定位、实测边界、限制和 Lua 引用。切到动效后可以选择真机片段或本地模拟器预览，拖动时间条看单帧与并集。深色图像用于辨认，数值以差分结果为准。播放依赖本机媒体，缺视频时仍可查逐帧边界。
+
+可移植模块在 [kit/atlas](../kit/atlas/)，工作室关键词为 `千星图集`。保留该目录结构即可使用。原录屏、现场截图、缓存和生成的网页留在本机。复用时用自己的控件模板，禁止复制测量图的模板 GUID。
+
 ## 01 · 可追溯清单
 
 2026-12-25 的 1920 × 810 录屏共 2474 帧。约 3.5–20.2 秒为特效选择器，先循环、筛选、再次展开，12.6–13.2 秒过渡到非循环。23.776 秒进入图片，单色功能图标只出现前四行，随后按彩色装饰、两组底板、基础形状、手柄提示、分隔线、特殊字符、技能天赋、道具、造物、人物顺序浏览。逐段首尾帧和 PTS 见 [覆盖表](../kit/atlas/data/coverage.json)。视频中可定位图片 1416，动效 159。另有两张图露出一部分但编号被录制按钮挡住，未计入。
@@ -24,7 +28,7 @@ node E:/h/genshin-ts/scripts/py.mjs atlas/inventory.py
 
 [真机记录](../kit/atlas/data/native.json) 取 QQ20261226-003036.mp4 的两个连续完整轮次。1920×810 录屏四角标点实测原点 (960,404.4)，比例 (0.90133,0.9015) px/UI。八位小端页码，0–55，每四页为一组 128 个 ID 升序的 16×8 网格，每组依次是 80×80 深浅底、88×52 深浅底。每段第七帧取样，[运行清单](../kit/atlas/data/run.json) 保留两轮每页实际参数、散列与 PTS。像素贡献估算为 255 × (1 − medianRGB(浅图 − 深图) / 实测底色亮度差)，32 为含软边阈值，128 为核心。噪声、阴影与低透明度可能混合，softPixels 不作阴影语义判断。holes 为 ≥10 px² 内孔，centerClear 为中心透明。压缩或滤波会使留白略负、fill 略大于 1。
 
-box 从控件左上起算 [左,上,右,下)，单位为 UI，pad 同序。offset 为可见中心相对控件中心的偏移，右、上为正。projectionError 为按两轴比例预测宽版四边的最大误差，repeatError 为两轮对应四边最大差。1692 项两档可见，跨尺寸和复测误差均 ≤2.5 UI 且无已知遮挡或采样边界接触。38 项被隔离，其中 26 项跨鼠标覆盖区。可用项跨尺寸误差中位 0.699，P95 约 1.22 UI。单个视频像素约 1.11 UI。只支持当前中心锚与两档间的估算，极端比例、旋转、遮罩、不同设备须复测。两档数值接近不足以判定切片、固定边距或等比行为。
+box 从控件左上起算 [左,上,右,下)，单位为 UI，pad 同序。offset 为可见中心相对控件中心的偏移，右、上为正。projectionError 为按两轴比例预测宽版四边的最大误差，repeatError 为两轮对应四边最大差。1698 项两档可见，跨尺寸和复测误差均 ≤2.5 UI 且无已知遮挡或采样边界接触。32 项被隔离，其中 20 项跨鼠标覆盖区。可用项跨尺寸误差中位 0.699，P95 约 1.22 UI。单个视频像素约 1.11 UI。只支持当前中心锚与两档间的估算，极端比例、旋转、遮罩、不同设备须复测。两档数值接近不足以判定切片、固定边距或等比行为。
 
 [模拟器](../kit/atlas/data/images.json) 的 1097 张普通、440 张切片和 6 个几何代理按本机渲染策略测原图与三档输出，alpha ≥24。有 44 张按 80 方框外推至宽版或 160 方框误差超过 2 px。187 项无模拟器数据。模拟器切片标记只描述该渲染器。
 
@@ -32,7 +36,7 @@ box 从控件左上起算 [左,上,右,下)，单位为 UI，pad 同序。offset
 node atlas/simulator.mjs --prepare
 node atlas/measure.mjs
 node E:/h/genshin-ts/scripts/py.mjs atlas/device.py
-node E:/h/genshin-ts/scripts/py.mjs atlas/native.py "C:/Users/Administrator/Downloads/QQ20261226-003036.mp4"
+node E:/h/genshin-ts/scripts/py.mjs atlas/native.py "C:/Users/Administrator/Downloads/QQ20261226-003036.mp4" "C:/Users/Administrator/Downloads/QQ20261226-003554.mp4"
 node E:/h/genshin-ts/scripts/py.mjs atlas/images.py
 node atlas/probe/regression.mjs
 lua53 atlas/probe/check.lua evidence/map/new.lua
@@ -55,3 +59,66 @@ node E:/h/genshin-ts/scripts/py.mjs atlas/measure_fx.py
 node E:/h/genshin-ts/scripts/py.mjs atlas/motion.py "C:/Users/Administrator/Downloads/QQ20261226-003554.mp4"
 node E:/h/genshin-ts/scripts/py.mjs atlas/fx.py
 ```
+
+## 04 · 选材、拟合与接入
+
+[表格](../evidence/atlas.csv) 可直接筛选，[图片复测清单](../evidence/review.csv) 列出尚未放行的 32 项。原有 38 个风险项中的 100181、100182、102015、102016、103091、103092 使用了 003554 开头两次无遮挡的画面，详见 recording 字段。第一次 2/3 号深浅对照横跨视频首段与切回，其余按页码和画布复核。其余 20 个鼠标区样本在图集中只显示现场缩略图。详情保留风险数值，换算入口关闭。
+
+任何新工作室项目均可运行 `node game.mjs find "千星图集"`，以返回项的 source 为根目录使用下列入口。共享卡片 qxqy-atlas-20261226-v1 固定 12 个源文件散列，引用变化时需复核。E:/h/qxqy-atlas-check-20261226 的无地图验收通过 tests/atlas-consumer.mjs，已实调目录搜索、换算、逐帧与拟合，两个项目的 doctor 均成功。共享目录只登记本机源路径及摘要。
+
+```powershell
+node kit/atlas/index.mjs 雷能量满值
+node kit/atlas/index.mjs get 10001001
+node kit/atlas/index.mjs layout 100005 50 45
+node kit/atlas/fit.mjs evidence/fit/composite.png evidence/fit/example 4
+```
+
+```js
+import { search, layout, frames, simulation } from './kit/atlas/index.mjs'
+const images = search('圆环', { kind:'image', eligible:true, minRatio:.8, maxRatio:1.2 })
+const placement = layout(images[0].id, 80, 80, 0, 0)
+const shots = search('', { kind:'fx', maxSeconds:1 })
+const activeFrames = frames(shots[0].id).native
+const reference = simulation(shots[0].id)
+```
+
+layout 输入目标可见宽高和可见中心。取最接近目标比例的一档，按目标与实测可见宽高之比分别缩放控件，把目标中心减去缩放后的偏移得到 anchoredPosition。extrapolated 提示超出两档范围，observedError 仅为校准样本最大误差。引用 100005 的可见目标 50×45 得控件约 49.39×47.73、中心 (−0.24,−0.78)，属于外推。
+
+```lua
+-- cell 和 pulse 是调用游戏自己的原生模板实例。
+cell:SetAnchorMin(.5,.5)
+cell:SetAnchorMax(.5,.5)
+cell:SetPivot(.5,.5)
+cell:SetSizeDelta(49.39,47.73)
+cell:SetAnchoredPosition(-.24,-.78)
+cell:SetImage(Enum.ImageSource.StaticReference,100005)
+pulse.playSoundEffect=false
+pulse.animationId=10001001
+pulse:PlayAnimation()
+```
+
+### 图元拟合
+
+[入口](../kit/atlas/fit.mjs) 可用 QXQY_SHAPEFIT 指向现有工具链。保留 legacyFit，另提供 fitAtlas。工具链负责图像、三种基础图元覆盖率和指标。扩充路径只接受从用户录屏标定且通过检测的 100004–6 和 100101–6，使用 40×40 的四位覆盖率，核心区白色检查允许着色。先比较不同形状首层，再逐层求最小残差着色。输出 PNG、JSON 和 Lua 表，行内依次为 ID、中心 X/Y、控件宽高、有符号 ARGB，按从底至顶顺序创建。默认不旋转，最长边 80 的网格搜索，面向小图标。原图背景先作不透明合成。旋转、连续几何、照片细节和极端比例继续按原引擎能力选择。
+
+[实跑对照](../kit/atlas/data/bench.json) 以 80×80 相同目标、同一预算比较，计入一个底色控件。下表为 PSNR dB 与毫秒，越高越接近目标，耗时越短越快。原引擎为一次随机运行，另外两列共用候选搜索且取三次耗时中位。仅对这三张几何目标和本机性能有效。组合图仅贪心选第一层曾得到 16.88 dB，允许三个起始形状后恢复内圈，升至 20.83。
+
+| 目标 | 控件总数 | 原 primitive + refine | 同搜索三图元 | 同搜索十二图元 |
+|---|---:|---:|---:|---:|
+| 环轮廓 | 2 | 13.67 / 102.2 | 14.39 / 21.7 | 23.61 / 23.6 |
+| 星形图案 | 4 | 18.09 / 117.2 | 18.59 / 61.0 | 28.04 / 74.8 |
+| 复合徽章 | 4 | 12.66 / 114.9 | 15.79 / 40.3 | 20.83 / 75.3 |
+
+### 自动复测
+
+```powershell
+node tests/atlas.mjs
+node tests/atlas-fit.mjs
+node atlas/retest.mjs
+node atlas/retest.mjs --recording "D:/your-test.mp4"
+node atlas/retest.mjs --rebuild
+```
+
+前两项分别验证可移植数据与拟合器。第三项为采集机离线完整回归，含原故障样本、模板与 Lua、数值、CSV、图集重建和 jsdom 操作测试。新录像用 --recording 导入候选，不会直接覆盖共享索引。--rebuild 按上述三段录屏散列、现场 JPEG、模拟器缓存和两份 f23 解析结果重算。可依次传入三段 MP4 路径，原件身份不变。不接管窗口、不写地图。模拟器缓存首次缺失时使用 simulator.mjs --prepare。DOM 回归需本机 evidence/viewtest 下的 jsdom 26。它验证检索与播放控制逻辑，浏览器的 H.264 / VP9 硬件和本地文件策略仍需独立确认。图集依赖本机 gallery.jpg、source/motion.mp4、fit/sheet.png，模拟器预览按本机已校验视频路径读取，缺失媒体时请以逐帧数值为准。
+
+原始文件均在本机。只共享 kit/atlas 和测试即可使用定量数据与拟合器。复测后若来源散列改变，检查差异并按 docs/STUDIO.md 用新版本重新登记。

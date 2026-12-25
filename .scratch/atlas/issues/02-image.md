@@ -6,4 +6,4 @@
 - [x] 核对不同尺寸的映射，识别拉伸、等比、切片或固定边距等实际行为。保留可复算证据，不能确定时标注未测。
 - [x] 输出可读预览和机器可读尺寸表。逐项检查是否覆盖清单。用预期边界对照实测位置并报告误差，未测项不得自动参与精确布局。
 
-1730 张真机双尺寸绑定与对照，1692 项通过，38 项保留风险。见 kit/atlas/data/native.json、run.json。复跑 atlas/native.py 和 images.py，条件见 atlas/README.md。
+1730 张真机双尺寸绑定与对照，1698 项通过，32 项保留风险。见 kit/atlas/data/native.json、run.json。复跑 atlas/native.py 和 images.py，条件见 atlas/README.md。

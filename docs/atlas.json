@@ -1,0 +1,7 @@
+{
+  "id":"qxqy-atlas-20261226-v1",
+  "topic":"千星图集 atlas 图片 原生 ID 界面动效 特效 尺寸 留白 锚点 图元拟合 shapefit",
+  "use":"从来源根目录运行 node kit/atlas/index.mjs 雷能量满值 或 node kit/atlas/index.mjs layout 100005 50 45。直接导入 kit/atlas/index.mjs 的 search、layout、frames。离线检索页见来源根目录 evidence/index.html，使用和复测见 atlas/README.md。PNG 拟合入口 kit/atlas/fit.mjs。",
+  "files":["kit/atlas/index.mjs","kit/atlas/layout.mjs","kit/atlas/fit.mjs","kit/atlas/data/inventory.json","kit/atlas/data/native.json","kit/atlas/data/images.json","kit/atlas/data/fx.json","kit/atlas/data/frames.json","kit/atlas/data/masks.json","kit/atlas/data/bench.json","tests/atlas.mjs","tests/atlas-fit.mjs"],
+  "evidence":"2026.12.26.1。控件 100 方框不能限定动效，指针遮挡影响差分。node tests/atlas.mjs 验 1730 图片绑定，80 方框和 88×52 两轮真机差分，1698 项可估算、32 项禁用。159 特效 22439 次真机采样含短窗和触边，另有 22645 帧模拟器全预览。静止中心锚点，真机窗口不保证完整上界。node tests/atlas-fit.mjs 用相同预算对照原引擎及三与十二图元，拟合结果为离线证据。"
+}
